@@ -1,11 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
+  <!-- daisyUI && Tailwindcss -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- fontawsome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
+
 <body>
-  <p>dfghjkl;</p>
+  <section >
+    <nav class=" bg-base-100 shadow py-5">
+      <div class="flex justify-between container mx-auto">
+        <div class="flex items-center gap-2">
+          <img class="w-9" src="./assets/github-logo.png" alt="logo" />
+          <p class="text-2xl font-bold hidden md:block">
+            GitHub Issues Tracker
+          </p>
+        </div>
+        <div class=" flex gap-2">
+          <input id="search" type="text" placeholder="Search issues..."
+            class="input input-bordered outline-none w-42 md:w-fit" />
+          <button id="newissue" class="btn btn-primary">+ New Issue</button>
+        </div>
+      </div>
+    </nav>
+  </section>
+  <!--  -->
+  <section class="bg-white w-6xl mx-auto my-6 border-2 p-2.5">
+        <button id="btn-all" class="btn btn-primary">All</button>
+        <button  id="btn-open" class="btn">Open</button>
+        <button id="btn-closed" class="btn">Closed</button>
+  </section>
+  <!--  -->
+  <section class="bg-white w-6xl mx-auto my-6 border-2 p-2.5">
+    <div class=" flex justify-between items-center">
+    <div class="flex items-center gap-2">
+      <div class="">
+        <img src="./assets/Aperture.png" alt="">
+      </div>
+      <div class="">
+        <div class=" flex gap-1">
+          <p id="counter" class="font-bold">0</p>
+          <h1 class="font-bold">Issues</h1>
+        </div>
+        <p>Track and manage your project issues</p>
+      </div>
+    </div>
+     <div class=" flex gap-2">
+       <p><i class="fa-solid fa-circle text-[#00A96E]"></i> Open</p>
+       <p><i class="fa-solid fa-circle text-[#A855F7]"></i> Closed</p>
+     </div>
+    </div>
+  </section>
 </body>
+
 </html>
